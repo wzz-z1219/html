@@ -1,0 +1,14 @@
+{
+  "name": "agricultural-policy-assembly",
+  "version": "1.0.0",
+  "description": "农业农村领域政策汇编 - 阿里云 OSS + CDN 部署版本",
+  "main": "deploy-oss.js",
+  "scripts": {
+    "deploy": "node deploy.js",
+    "deploy:oss": "node deploy-oss.js",
+    "build": "echo '项目已准备好部署'"
+  },
+  "keywords": ["agriculture", "policy", "deployment", "oss", "cdn"],
+  "author": "",
+  "license": "MIT"
+}
